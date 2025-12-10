@@ -374,20 +374,14 @@ The script generates 5 migration-related Epics:
 **Total:** 5 Epics + 51 Stories (all linked and initialized)
 
 ---
+### 1. Run the shellscipt filw
+chmod +x setup_and_run.sh
+./setup_and_run.sh
 
-# 🛠️ Prerequisites
+### 2. Jira E-mail and Base URL
 
-### 1. Python Version
-
-Python **3.7+**
-
-### 2. Required Packages
-
-Install:
-
-```bash
-pip install requests
-```
+1. You can get it directly from the browser address bar — it's the part before any /jira, /projects, or /browse paths.
+2. Get Authorised E-mail
 
 ### 3. Jira API Token
 
